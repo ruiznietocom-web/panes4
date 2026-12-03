@@ -1,0 +1,32 @@
+{
+  "files": {
+    "main.css": "/static/css/main.47167255.css",
+    "main.js": "/static/js/main.587f2b0b.js",
+    "static/js/28.0c8df464.chunk.js": "/static/js/28.0c8df464.chunk.js",
+    "static/js/76.93635229.chunk.js": "/static/js/76.93635229.chunk.js",
+    "static/js/182.f8b8fa2c.chunk.js": "/static/js/182.f8b8fa2c.chunk.js",
+    "static/js/727.349aff4f.chunk.js": "/static/js/727.349aff4f.chunk.js",
+    "static/media/corazon.jpg": "/static/media/corazon.bd61b6dfe9254928b0f9.jpg",
+    "static/media/pantomate.jpg": "/static/media/pantomate.7285b16f40266164115a.jpg",
+    "static/media/panoliva.jpg": "/static/media/panoliva.0dc60979c936cb23ec27.jpg",
+    "static/media/pantomateb.jpg": "/static/media/pantomateb.82abaea9ce7771f67b99.jpg",
+    "static/media/bollos.jpg": "/static/media/bollos.d8243f3f084e0da32e1e.jpg",
+    "static/media/pancacao.jpg": "/static/media/pancacao.a7a012c4e4e18282a967.jpg",
+    "static/media/barras.jpg": "/static/media/barras.3dea99a2bf58515b911c.jpg",
+    "static/media/panajo.jpg": "/static/media/panajo.265b6740a287e4183534.jpg",
+    "static/media/bollopulga.jpg": "/static/media/bollopulga.29796db939d6c016431c.jpg",
+    "static/media/pulguitas.jpg": "/static/media/pulguitas.0d0d082416bc8b229ec7.jpg",
+    "static/media/logo.jpg": "/static/media/logo.fc2347e3893c0c13a391.jpg",
+    "index.html": "/index.html",
+    "main.47167255.css.map": "/static/css/main.47167255.css.map",
+    "main.587f2b0b.js.map": "/static/js/main.587f2b0b.js.map",
+    "28.0c8df464.chunk.js.map": "/static/js/28.0c8df464.chunk.js.map",
+    "76.93635229.chunk.js.map": "/static/js/76.93635229.chunk.js.map",
+    "182.f8b8fa2c.chunk.js.map": "/static/js/182.f8b8fa2c.chunk.js.map",
+    "727.349aff4f.chunk.js.map": "/static/js/727.349aff4f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.47167255.css",
+    "static/js/main.587f2b0b.js"
+  ]
+}

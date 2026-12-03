@@ -63,7 +63,7 @@ const ChristmasDecorations = () => {
             // Programar el siguiente paso: 5s visible + 5s espera = cada 10 segundos
             nextStepTimer = setTimeout(() => {
                 setStep(prev => prev + 1);
-            }, 10000);
+            }, 30000);
         };
 
         // Pequeño retraso inicial solo para el primer paso

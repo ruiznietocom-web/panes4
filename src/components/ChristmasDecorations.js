@@ -1,13 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 
-// PapaNoel3 is removed
 import Nutcracker from './Nutcracker';
-import Snowman from './Snowman';
-// Reno is removed
-// Elfo is removed
-import YoNavidad from './YoNavidad';
-import ReyesMagos from './ReyesMagos';
 
 const Snowflake = ({ delay, duration, xStart, size }) => (
     <motion.div
@@ -38,10 +32,8 @@ const Snowflake = ({ delay, duration, xStart, size }) => (
 
 const ChristmasDecorations = () => {
     const [snowflakes, setSnowflakes] = useState([]);
-    const [activeCharacter, setActiveCharacter] = useState(null);
+    const [showNutcracker, setShowNutcracker] = useState(false);
     const [step, setStep] = useState(0);
-
-    const characters = ['nutcracker', 'snowman', 'yonavidad', 'reyesmagos'];
 
     useEffect(() => {
         // CAMBIA EL 50 POR OTRO NÚMERO (ej. 100 para más nieve, 20 para menos)
@@ -61,20 +53,17 @@ const ChristmasDecorations = () => {
         let startTimer;
 
         const runCycle = () => {
-            const index = step % characters.length;
-            const nextChar = characters[index];
+            setShowNutcracker(true);
 
-            setActiveCharacter(nextChar);
-
-            // Ocultar personaje después de 5 segundos
+            // Ocultar cascanueces después de 5 segundos
             hideTimer = setTimeout(() => {
-                setActiveCharacter(null);
+                setShowNutcracker(false);
             }, 5000);
 
-            // Programar el siguiente paso: 5s visible + 15s espera = 20s total
+            // Programar el siguiente paso: 5s visible + 5s espera = cada 10 segundos
             nextStepTimer = setTimeout(() => {
                 setStep(prev => prev + 1);
-            }, 20000);
+            }, 10000);
         };
 
         // Pequeño retraso inicial solo para el primer paso
@@ -103,10 +92,7 @@ const ChristmasDecorations = () => {
                 />
             ))}
 
-            <Nutcracker isVisible={activeCharacter === 'nutcracker'} />
-            <Snowman isVisible={activeCharacter === 'snowman'} />
-            <YoNavidad isVisible={activeCharacter === 'yonavidad'} />
-            <ReyesMagos isVisible={activeCharacter === 'reyesmagos'} />
+            <Nutcracker isVisible={showNutcracker} />
         </div>
     );
 
